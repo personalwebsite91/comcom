@@ -1,0 +1,8 @@
+{
+  "name": "BharatConnect Community",
+  "description": "A secured, Indian-niche focused community platform with integrated chats, meetings, and data control.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
